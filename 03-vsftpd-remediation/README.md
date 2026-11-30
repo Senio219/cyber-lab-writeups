@@ -33,6 +33,8 @@ Result: `21/tcp closed ftp` (previously `open`).
 **Verification, step two — formal Nessus rescan:**
 
 
+https://github.com/Senio219/cyber-lab-writeups/blob/c0fc4797af70f1edc86a64ccc4ba4be76d371121/Screenshot%202026-11-29%20183853.png
+
 
 Re-ran the same Nessus scan used in write-up #4. Searching the results for "vsftpd" and "21" returned zero findings, confirming the Critical backdoor finding was resolved.
 
